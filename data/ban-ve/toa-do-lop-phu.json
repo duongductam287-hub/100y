@@ -1,0 +1,134 @@
+{
+ "khonggian": {
+  "ten": "Định hướng phát triển không gian (bản vẽ 06)",
+  "file": "sa-ban-3d/data/ov/khonggian.webp",
+  "goc_TL_TR_BR_BL": [
+   [
+    106.03583,
+    11.73744
+   ],
+   [
+    108.04577,
+    11.73198
+   ],
+   [
+    108.0493,
+    10.19731
+   ],
+   [
+    106.03936,
+    10.2028
+   ]
+  ]
+ },
+ "sudungdat": {
+  "ten": "Định hướng sử dụng đất (bản vẽ 15)",
+  "file": "sa-ban-3d/data/ov/sudungdat.webp",
+  "goc_TL_TR_BR_BL": [
+   [
+    105.83335,
+    11.73755
+   ],
+   [
+    108.04569,
+    11.73208
+   ],
+   [
+    108.04891,
+    10.1978
+   ],
+   [
+    105.83657,
+    10.20329
+   ]
+  ]
+ },
+ "duongbo": {
+  "ten": "Giao thông đường bộ (bản vẽ 07)",
+  "file": "sa-ban-3d/data/ov/duongbo.webp",
+  "goc_TL_TR_BR_BL": [
+   [
+    106.15769,
+    11.73729
+   ],
+   [
+    108.04434,
+    11.73194
+   ],
+   [
+    108.04743,
+    10.19713
+   ],
+   [
+    106.16078,
+    10.20251
+   ]
+  ]
+ },
+ "duongsat": {
+  "ten": "Đường sắt, metro, đường thủy, hàng không (bản vẽ 08)",
+  "file": "sa-ban-3d/data/ov/duongsat.webp",
+  "goc_TL_TR_BR_BL": [
+   [
+    106.11872,
+    11.73749
+   ],
+   [
+    107.89724,
+    11.73233
+   ],
+   [
+    107.89781,
+    10.19736
+   ],
+   [
+    106.11929,
+    10.20255
+   ]
+  ]
+ },
+ "nangluong": {
+  "ten": "Năng lượng và chiếu sáng (bản vẽ 10)",
+  "file": "sa-ban-3d/data/ov/nangluong.webp",
+  "goc_TL_TR_BR_BL": [
+   [
+    106.04279,
+    11.73739
+   ],
+   [
+    107.83715,
+    11.73261
+   ],
+   [
+    107.83999,
+    10.19798
+   ],
+   [
+    106.04563,
+    10.20279
+   ]
+  ]
+ },
+ "capnuoc": {
+  "ten": "Cấp nước (bản vẽ 09)",
+  "file": "sa-ban-3d/data/ov/capnuoc.webp",
+  "goc_TL_TR_BR_BL": [
+   [
+    105.99202,
+    11.73962
+   ],
+   [
+    107.56754,
+    11.73511
+   ],
+   [
+    107.56761,
+    10.19998
+   ],
+   [
+    105.99209,
+    10.20452
+   ]
+  ]
+ }
+}

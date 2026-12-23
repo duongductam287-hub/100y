@@ -1,0 +1,1058 @@
+{
+ "t": "TP.HCM 2025–2050",
+ "s": "tầm nhìn 100 năm",
+ "col": "#f6c445",
+ "b": [
+  "<b>Công thức nhớ: 1 · 3 · 5-5-5-10 · 27 · 4-10 · 5</b>",
+  "<b>1</b> tầm nhìn: đô thị toàn cầu, đáng sống, ngang tầm thế giới",
+  "<b>3</b> mốc: 2030 · 2045 · 2075+",
+  "<b>5-5-5-10</b>: 5 cực · 5 liên kết · 5 vệ tinh · 10 vùng",
+  "<b>27</b> triệu dân năm 2050 (gồm dân số quy đổi)",
+  "<b>4-10</b>: 4 trụ cột kinh tế, 10 nhóm ngành ưu tiên",
+  "<b>5</b> dự án lớn tạo đột phá (bản vẽ 20)"
+ ],
+ "hint": "Bấm vào một nhánh để mở nhánh con. Bấm lần nữa để thu lại.",
+ "src": "NQ 123/NQ-HĐND ngày 30/10/2026 · QĐ 7308/QĐ-UBND ngày 31/10/2026 · KH 643/KH-UBND ngày 16/11/2026 · Bộ bản vẽ quy hoạch (VIUP – BCG – Nikken Sekkei)",
+ "c": [
+  {
+   "t": "Phạm vi & quy mô",
+   "s": "đất, người, thời kỳ",
+   "col": "#8b9cff",
+   "src": "QĐ 7308 mục I–II; bản vẽ 23",
+   "b": [
+    "Thành phố sau sắp xếp: Sài Gòn + Bình Dương + Bà Rịa – Vũng Tàu cũ."
+   ],
+   "c": [
+    {
+     "t": "Ranh giới lập quy hoạch",
+     "b": [
+      "~6.772,59 km², 168 đơn vị hành chính: 113 phường, 54 xã, đặc khu Côn Đảo",
+      "Cộng phần không gian biển và lấn biển",
+      "Nghiên cứu cùng Tây Ninh, Đồng Nai, Đồng Tháp, Lâm Đồng"
+     ],
+     "src": "QĐ 7308 mục I"
+    },
+    {
+     "t": "Thời kỳ & phân kỳ",
+     "b": [
+      "Thời kỳ 2025–2050, tầm nhìn 100 năm (đến khoảng 2125)",
+      "3 giai đoạn thực hiện: 2026–2030 · 2031–2040 · 2041–2050"
+     ],
+     "src": "QĐ 7308 mục I"
+    },
+    {
+     "t": "Dân số 18 → 27 triệu",
+     "chart": "pop",
+     "b": [
+      "Gồm dân số trung bình và dân số quy đổi (khách, lao động vãng lai)",
+      "Dân số quy hoạch được điều chỉnh ±5% giữa các vùng"
+     ],
+     "src": "Bản vẽ 23; QĐ 7308"
+    },
+    {
+     "t": "Đất xây dựng & lao động",
+     "tbl": [
+      [
+       "Năm",
+       "Đất xây dựng (nghìn ha)",
+       "Lao động"
+      ],
+      [
+       "2030",
+       "280–290",
+       "~8,2 triệu"
+      ],
+      [
+       "2035",
+       "305–315",
+       "~9,0 triệu"
+      ],
+      [
+       "2040",
+       "330–345",
+       "~9,9 triệu"
+      ],
+      [
+       "2045",
+       "350–362",
+       "~10,7 triệu"
+      ],
+      [
+       "2050",
+       "365–390",
+       "~11,3 triệu"
+      ]
+     ],
+     "src": "QĐ 7308"
+    }
+   ]
+  },
+  {
+   "t": "Tầm nhìn & mục tiêu",
+   "s": "3 mốc, GRDP 10 lần",
+   "col": "#4cc9f0",
+   "src": "NQ 123; QĐ 7308 mục III; bản vẽ 23",
+   "b": [
+    "<i>“Đô thị toàn cầu, thông minh, hiện đại, phát triển toàn diện, sánh ngang các đô thị hàng đầu thế giới; trung tâm kinh tế, tài chính, thương mại, dịch vụ, KHCN, ĐMST, công nghiệp công nghệ cao, cảng biển và logistics có sức cạnh tranh quốc tế.”</i>"
+   ],
+   "c": [
+    {
+     "t": "Đến 2030",
+     "b": [
+      "Đô thị văn minh, hiện đại, nổi trội Đông Nam Á; top 100 thành phố toàn cầu",
+      "Trung tâm kinh tế, văn hóa, KHCN, ĐMST, logistics, hội nhập quốc tế",
+      "Đi đầu công nghiệp hóa – hiện đại hóa"
+     ],
+     "src": "Bản vẽ 23"
+    },
+    {
+     "t": "Đến 2045",
+     "b": [
+      "Trung tâm kinh tế, văn hóa – xã hội, KHCN, ĐMST của châu Á",
+      "Nhóm 100 thành phố tốt nhất thế giới",
+      "Điểm đến hấp dẫn toàn cầu, chất lượng sống cao"
+     ],
+     "src": "Bản vẽ 23; QĐ 7308"
+    },
+    {
+     "t": "2075 và xa hơn",
+     "b": [
+      "Đô thị toàn cầu, sánh ngang đô thị phát triển hàng đầu",
+      "Tăng trưởng xanh, bền vững, thích ứng biến đổi khí hậu",
+      "Mốc 2075: 100 năm thống nhất đất nước"
+     ],
+     "src": "Bản vẽ 23; NQ 123"
+    },
+    {
+     "t": "GRDP 200 → 2.500 tỷ USD",
+     "chart": "grdp",
+     "b": [
+      "GRDP/người: ≥ 14.500 USD (2030) → ≥ 90.000 USD (2050) → ≥ 100.000 USD (2075+)",
+      "Tăng trưởng ≥ 10,5%/năm (2026–30), ≥ 10% đến 2045, ≥ 6% (2046–50)"
+     ],
+     "src": "Bản vẽ 23; QĐ 7308"
+    },
+    {
+     "t": "Chỉ tiêu chủ yếu",
+     "tbl": [
+      [
+       "Chỉ tiêu",
+       "2030",
+       "2050"
+      ],
+      [
+       "Kinh tế số / GRDP",
+       "30–40%",
+       "~60% (từ 2035)"
+      ],
+      [
+       "HDI",
+       "> 0,8",
+       "> 0,9"
+      ],
+      [
+       "Chi R&D / GRDP",
+       "2–3%",
+       "—"
+      ],
+      [
+       "Phát thải ròng",
+       "—",
+       "bằng 0 từ 2045"
+      ],
+      [
+       "Vận tải công cộng",
+       "35–50%",
+       "65%"
+      ]
+     ],
+     "src": "Bản vẽ 23; QĐ 7308"
+    }
+   ]
+  },
+  {
+   "t": "Cấu trúc không gian",
+   "s": "5 cực · 5 liên kết · 5 vệ tinh · 10 vùng",
+   "col": "#f2643a",
+   "src": "QĐ 7308 mục IV; bản vẽ 17, 19",
+   "map": "Cực động lực, Liên kết, Vệ tinh, Vùng",
+   "b": [
+    "Siêu đô thị <b>đa cực, đa trung tâm, đa tầng</b>: từ cấu trúc cộng gộp sau sắp xếp chuyển sang một mạng lưới đô thị thống nhất."
+   ],
+   "c": [
+    {
+     "t": "5 cực động lực",
+     "s": "đánh số theo bản vẽ 19",
+     "map": "Cực động lực",
+     "b": [
+      "Mỗi cực có một “tính chất” riêng, dồn việc làm và dân cư theo cực.",
+      "Số thứ tự theo bản vẽ 19; văn bản QĐ không đánh số."
+     ],
+     "src": "QĐ 7308; bản vẽ 19",
+     "c": [
+      {
+       "t": "1 · Lõi trung tâm",
+       "col": "#ffd45c",
+       "b": [
+        "Sài Gòn – Chợ Lớn – Thủ Thiêm, đoạn trung tâm hai bờ sông Sài Gòn",
+        "“Trung tâm quản trị và tài chính”: quản trị siêu đô thị, tài chính quốc tế, dịch vụ cao cấp, di sản"
+       ]
+      },
+      {
+       "t": "2 · Đổi mới sáng tạo phía Đông",
+       "col": "#ffb020",
+       "b": [
+        "Thủ Đức – Thuận An – Dĩ An – Tân Uyên, nối sân bay Long Thành",
+        "“Thung lũng đổi mới sáng tạo của Đông Nam Á”: AI, bán dẫn, R&D, đại học"
+       ]
+      },
+      {
+       "t": "3 · Y tế – giáo dục phía Tây",
+       "col": "#ff8a3d",
+       "b": [
+        "Từ xã Bình Hưng đến xã Hóc Môn (Vĩnh Lộc – Bình Lợi – Bình Chánh)",
+        "“Trung tâm nghiên cứu, y tế – giáo dục”: y tế chuyên sâu, triển lãm cấp vùng"
+       ]
+      },
+      {
+       "t": "4 · Công nghiệp – logistics phía Bắc",
+       "col": "#f2643a",
+       "b": [
+        "Thủ Dầu Một – Bến Cát – Bàu Bàng",
+        "“Công xưởng công nghệ cao và logistics thông minh”"
+       ]
+      },
+      {
+       "t": "5 · Cảng biển – FTZ phía Nam",
+       "col": "#ffe39a",
+       "b": [
+        "Châu Đức, Phú Mỹ, Long Sơn, Bà Rịa và khu cảng Cần Giờ",
+        "“Trung tâm giao thương quốc tế”: cảng trung chuyển, khu thương mại tự do, năng lượng"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "5 liên kết chiến lược",
+     "map": "Liên kết",
+     "src": "QĐ 7308",
+     "c": [
+      {
+       "t": "Bắc – Nam",
+       "b": [
+        "CT Chơn Thành – Hoa Lư, CT Mộc Bài, QL22, sông Sài Gòn – Đồng Nai, ĐS Bàu Bàng – Long Thành – Cái Mép",
+        "Nối cửa ngõ Bắc → trung tâm → Long Thành → Phú Mỹ, Cái Mép – Thị Vải"
+       ]
+      },
+      {
+       "t": "Đông – Tây",
+       "b": [
+        "ĐBSCL ↔ trung tâm ↔ Long Thành ↔ biển",
+        "VĐ3, VĐ4, VĐ5, CT HCM – Long Thành – Dầu Giây, Biên Hòa – Vũng Tàu, Võ Văn Kiệt kéo dài, đường ven biển"
+       ]
+      },
+      {
+       "t": "Công nghiệp – logistics",
+       "b": [
+        "Bến Cát → Tân Uyên → Dĩ An → Hiệp Phước → Cái Mép",
+        "Chuỗi sản xuất – kho vận – cảng – hàng không đa phương thức"
+       ]
+      },
+      {
+       "t": "Hạ tầng đa tầng",
+       "b": [
+        "Ngầm – mặt đất – tầm thấp – tầm cao – hạ tầng số",
+        "Xương sống là đường sắt đô thị + TOD"
+       ]
+      },
+      {
+       "t": "Xanh – xanh dương",
+       "b": [
+        "Hồ, rừng phía Bắc → sông Sài Gòn, Đồng Nai, Soài Rạp, Thị Vải → rừng ngập mặn Cần Giờ → biển, Côn Đảo"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "5 trung tâm vệ tinh",
+     "map": "Vệ tinh",
+     "src": "QĐ 7308",
+     "c": [
+      {
+       "t": "Côn Đảo",
+       "b": [
+        "Du lịch, đô thị sinh thái biển đảo, di sản – lịch sử; đảo xanh phát thải thấp"
+       ]
+      },
+      {
+       "t": "Vũng Tàu – Long Hải – Hồ Tràm",
+       "b": [
+        "Chuỗi đô thị nghỉ dưỡng, dịch vụ biển quốc tế, MICE, kinh tế đêm"
+       ]
+      },
+      {
+       "t": "Hóc Môn – Củ Chi",
+       "b": [
+        "Đô thị sinh thái cửa ngõ Tây Bắc, công nghệ sinh học, nông nghiệp CNC"
+       ]
+      },
+      {
+       "t": "Bàu Bàng",
+       "b": [
+        "Công nghiệp công nghệ cao, logistics, đô thị công nghiệp thế hệ mới, trung tâm thể thao phía Bắc"
+       ]
+      },
+      {
+       "t": "Bắc Tân Uyên",
+       "b": [
+        "Dịch vụ công nghiệp, logistics, đại học, đô thị sinh thái ven sông Đồng Nai"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "10 vùng quản trị",
+     "map": "Vùng",
+     "b": [
+      "Khung quản lý, điều phối; <b>không phải</b> đơn vị hành chính.",
+      "Xếp phường, xã theo bản vẽ 17; diện tích khớp QĐ 7308."
+     ],
+     "src": "QĐ 7308; bản vẽ 17",
+     "chart": "zones",
+     "c": [
+      {
+       "t": "1 · Lõi đô thị – tài chính – di sản",
+       "b": [
+        "17.000–17.500 ha · 5,90–6,20 triệu dân",
+        "Chính trị, hành chính, tài chính; bảo tồn di sản, tái thiết, TOD, không gian ngầm"
+       ]
+      },
+      {
+       "t": "2 · Đổi mới sáng tạo phía Đông",
+       "b": [
+        "42.900–43.300 ha · 4,98–5,25 triệu dân",
+        "Đô thị tri thức, đại học, công nghệ cao; đầu mối với Long Thành"
+       ]
+      },
+      {
+       "t": "3 · Tây – Tây Nam",
+       "b": [
+        "83.200–83.600 ha · 5,79–6,09 triệu dân",
+        "3A Bình Chánh – Bình Tân · 3B Củ Chi – Hóc Môn (theo bản vẽ 17)",
+        "Cửa ngõ ĐBSCL: logistics, y sinh, y tế, giáo dục; giữ vùng trữ nước"
+       ]
+      },
+      {
+       "t": "4 · Công nghiệp – dịch vụ phía Bắc",
+       "b": [
+        "160.000–160.400 ha · 3,10–3,26 triệu dân",
+        "Hậu phương sản xuất hiện đại: công nghiệp công nghệ cao, xanh, logistics"
+       ]
+      },
+      {
+       "t": "5 · Sinh thái & dự trữ",
+       "b": [
+        "130.200–131.000 ha · 0,84–0,98 triệu dân",
+        "5A Dầu Tiếng · 5B Xuyên Mộc",
+        "Bảo vệ nguồn nước, rừng; quỹ đất dự trữ dài hạn"
+       ]
+      },
+      {
+       "t": "6 · Tây Bắc và phía Nam",
+       "warn": 1,
+       "b": [
+        "18.100–18.500 ha · 2,17–2,28 triệu dân",
+        "Bản vẽ 17: Nhà Bè – Hiệp Phước – khu Nam (Tân Thuận, Tân Hưng…), Bình Hưng, Chánh Hưng",
+        "<span class=\"flag\">Cần lưu ý</span> Văn bản QĐ ghi vùng 6 gồm cả Hóc Môn – Củ Chi, nhưng bản vẽ 17 xếp Củ Chi – Hóc Môn vào vùng 3. Diện tích tính theo bản vẽ khớp QĐ, nên sa bàn theo bản vẽ."
+       ]
+      },
+      {
+       "t": "7 · Sinh thái biển Cần Giờ",
+       "b": [
+        "71.900–72.300 ha · 0,56–0,59 triệu dân",
+        "Khu dự trữ sinh quyển; đô thị sinh thái, đô thị nước; cảng có chọn lọc"
+       ]
+      },
+      {
+       "t": "8 · Cảng biển – logistics – năng lượng",
+       "b": [
+        "99.400–99.800 ha · 1,11–1,34 triệu dân",
+        "Cái Mép – Thị Vải, FTZ, hàng hải, năng lượng, công nghiệp xanh"
+       ]
+      },
+      {
+       "t": "9 · Du lịch biển",
+       "b": [
+        "45.700–46.100 ha · 0,99–1,05 triệu dân",
+        "Vũng Tàu – Long Hải – Hồ Tràm – Bình Châu; hạn chế bê tông hóa bờ biển"
+       ]
+      },
+      {
+       "t": "10 · Đặc khu Côn Đảo",
+       "b": [
+        "7.500–8.100 ha · 0,065–0,07 triệu dân",
+        "Đảo xanh, phát triển theo sức tải; VQG và di tích"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điểm nhấn không gian",
+     "src": "QĐ 7308; bản vẽ 20",
+     "b": [
+      "Trung tâm chính trị – hành chính Thủ Thiêm – An Khánh",
+      "Trung tâm tài chính quốc tế ~898 ha, hai bờ sông Sài Gòn",
+      "Khu thể thao – văn hóa Rạch Chiếc, Bàu Bàng, Phú Thọ",
+      "Hành lang sông Sài Gòn – Đồng Nai: trục xanh – xanh dương",
+      "Chuỗi biển: Cần Giờ – Gành Rái – Cái Mép – Long Sơn – Vũng Tàu – Hồ Tràm – Côn Đảo"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Kinh tế: 4 trụ cột",
+   "s": "10 nhóm ngành ưu tiên",
+   "col": "#3ccf8e",
+   "src": "Bản vẽ 24; QĐ 7308 mục V",
+   "chart": "wf",
+   "b": [
+    "Tăng trưởng GRDP từ 5,5%/năm (2022–25) lên <b>10,5–11,5%/năm (2025–30)</b>, cộng thêm từ 4 trụ cột."
+   ],
+   "c": [
+    {
+     "t": "I · Động lực ĐMST cốt lõi",
+     "s": "+2,2–2,5 điểm %",
+     "col": "#3ccf8e",
+     "src": "Bản vẽ 24",
+     "b": [
+      "Trụ cột đóng góp nhiều nhất vào tăng trưởng 2025–2030",
+      "3 nhóm ngành: dịch vụ số & AI · trung tâm tài chính & kinh doanh khu vực · sản xuất tiên tiến"
+     ],
+     "c": [
+      {
+       "t": "Dịch vụ số & AI",
+       "b": [
+        "Trung tâm dữ liệu AI, 6G, ứng dụng AI thí điểm",
+        "Chuyển đổi số, chính quyền số (GovTech)"
+       ]
+      },
+      {
+       "t": "Trung tâm tài chính & kinh doanh",
+       "b": [
+        "IFC toàn cầu mới nổi (VIFC-HCMC), dịch vụ chuyên nghiệp đẳng cấp thế giới",
+        "Thị trường vốn, Fintech, tài chính xanh"
+       ]
+      },
+      {
+       "t": "Sản xuất tiên tiến",
+       "b": [
+        "Bán dẫn (OSAT trước, thiết kế chip sau), điện tử",
+        "Thiết bị, linh kiện, vật liệu tiên tiến"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "II · Công nghệ đột phá mới",
+     "s": "+0,7–0,9 điểm %",
+     "col": "#8cc63f",
+     "src": "Bản vẽ 24",
+     "b": [
+      "Công nghệ mới nổi: AI, an ninh mạng, vật liệu, sinh học; tăng R&D và thương mại hóa",
+      "2 nhóm ngành: công nghệ mới · điện toán & trung tâm dữ liệu"
+     ],
+     "c": [
+      {
+       "t": "Công nghệ mới",
+       "b": [
+        "Sinh học – dược phẩm, robot, kinh tế tầm thấp",
+        "R&D, thương mại hóa, tạo mẫu thử"
+       ]
+      },
+      {
+       "t": "Điện toán & trung tâm dữ liệu",
+       "b": [
+        "Hạ tầng số của miền Nam; dịch chuyển từ lưu trữ sang điện toán đám mây",
+        "TTDL quốc gia 3 (~40 ha) ở Long Sơn"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "III · Hạ tầng chiến lược",
+     "s": "+1,3–1,6 điểm %",
+     "col": "#ff5d8f",
+     "src": "Bản vẽ 24",
+     "b": [
+      "Nền tảng cho các trụ cột khác: năng lượng, logistics, xây dựng",
+      "3 nhóm ngành: năng lượng · logistics tiên tiến · xây dựng"
+     ],
+     "c": [
+      {
+       "t": "Năng lượng",
+       "b": [
+        "Trung tâm dầu khí tích hợp Long Sơn; LNG Phú Mỹ – Thị Vải",
+        "Điện gió ngoài khơi, BESS, công nghệ xanh"
+       ]
+      },
+      {
+       "t": "Logistics tiên tiến",
+       "b": [
+        "Khu thương mại tự do (FTZ), chuỗi lạnh, logistics cho công nghệ cao"
+       ]
+      },
+      {
+       "t": "Xây dựng",
+       "b": [
+        "Giao thông đa phương thức, đô thị vệ tinh, TOD, tái thiết đô thị, hạ tầng carbon thấp"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "IV · Chất lượng sống & dịch vụ",
+     "s": "+0,8–1,0 điểm %",
+     "col": "#4d7bff",
+     "src": "Bản vẽ 24",
+     "b": [
+      "Nâng tầm du lịch, giải trí; y tế thích ứng, kinh tế bạc; giáo dục tích hợp",
+      "2 nhóm ngành: du lịch & giải trí cao cấp · dịch vụ đô thị"
+     ],
+     "c": [
+      {
+       "t": "Du lịch & giải trí cao cấp",
+       "b": [
+        "Cụm du lịch mới (Cần Giờ, MICE), kinh tế đêm",
+        "Trung tâm sáng tạo nghệ thuật, giải trí"
+       ]
+      },
+      {
+       "t": "Dịch vụ đô thị",
+       "b": [
+        "Bán lẻ hiện đại, giáo dục, y tế",
+        "Dịch vụ cho kinh tế bạc"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kinh tế biển",
+     "src": "QĐ 7308",
+     "b": [
+      "Trung tâm hàng hải quốc tế; Khu thương mại tự do Cái Mép Hạ",
+      "Long Sơn: đô thị công nghiệp – cảng – công nghệ cao",
+      "Nghề cá trọng điểm Vũng Tàu, Cần Giờ"
+     ]
+    },
+    {
+     "t": "Kinh tế tầm thấp",
+     "s": "drone, eVTOL",
+     "src": "Bản vẽ 25, 20",
+     "c": [
+      {
+       "t": "Không phận",
+       "b": [
+        "Hoạt động dưới 1.000 m, có thể đến 3.000 m",
+        "Drone (dân sự, quân sự) và eVTOL (cất hạ cánh thẳng đứng)",
+        "Tầng 0–150 m: drone giao hàng, giám sát · 150–300 m: UAV logistics · đến 1.000 m: taxi bay 4–6 khách"
+       ]
+      },
+      {
+       "t": "Ưu tiên ngắn hạn",
+       "b": [
+        "An ninh & dịch vụ đô thị: giám sát, phản ứng nhanh",
+        "Nông nghiệp: năng suất +10–20%",
+        "Logistics: rút thời gian giao hàng 50–70%",
+        "Giải trí, du lịch: trình diễn drone, bay ngắm cảnh"
+       ]
+      },
+      {
+       "t": "Ưu tiên dài hạn",
+       "b": [
+        "Y tế, cứu hộ: phản ứng nhanh hơn 40–50%",
+        "Chở khách: taxi bay, trung chuyển sân bay, giảm 60–80% thời gian giờ cao điểm"
+       ]
+      },
+      {
+       "t": "Hạ tầng nền tảng",
+       "b": [
+        "Trung tâm điều hành UTM (AI), trung tâm dữ liệu, hạ tầng viễn thông, vệ tinh định vị",
+        "Cảng drone, cảng thẳng đứng, trạm sạc; sân bay chuyên dùng Gò Găng",
+        "Vùng cấm bay, hạn chế bay quanh Tân Sơn Nhất, Long Thành"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Xã hội – con người",
+   "s": "y tế, giáo dục, nhà ở",
+   "col": "#ff9f43",
+   "src": "Bản vẽ 26; QĐ 7308",
+   "b": [
+    "Lấy con người làm trung tâm: y tế đa tầng – đa cực; giáo dục đại học, nghề nghiệp hàng đầu châu Á."
+   ],
+   "c": [
+    {
+     "t": "Y tế",
+     "s": "trung tâm y tế ASEAN",
+     "stats": [
+      [
+       "77 → 80",
+       "tuổi thọ (2030 → 2045)"
+      ],
+      [
+       "68 → 71",
+       "năm sống khỏe"
+      ],
+      [
+       "21 → 35",
+       "bác sĩ / 10.000 dân (2030 → 2050)"
+      ],
+      [
+       "40 → 50",
+       "giường bệnh / 10.000 dân"
+      ]
+     ],
+     "b": [
+      "100% dân khám sức khỏe định kỳ, có hồ sơ điện tử; BHYT ≥ 95% (2026), toàn dân từ 2030",
+      "5 cụm y tế chuyên sâu: Trung tâm, Thủ Đức, Bình Dương, Tân Kiên, Bà Rịa – Vũng Tàu; bệnh viện cửa ngõ (Củ Chi – Hóc Môn, Thủ Đức…)",
+      "8 trụ cột đến 2045: hạ tầng đa tầng, liên thông tuyến, kỹ thuật mũi nhọn, chăm sóc người cao tuổi, du lịch y tế, nhân lực, ĐMST – y tế số, KCN Y – Dược"
+     ],
+     "src": "Bản vẽ 26"
+    },
+    {
+     "t": "Giáo dục – đào tạo",
+     "s": "đại học hàng đầu châu Á",
+     "stats": [
+      [
+       "≥ 300",
+       "phòng học / 100.000 dân (2030)"
+      ],
+      [
+       "1 → 2 triệu",
+       "sinh viên (2030 → 2050)"
+      ],
+      [
+       "45 → 70%",
+       "tỷ trọng STEM bậc đại học"
+      ],
+      [
+       "89 → >98%",
+       "lao động qua đào tạo có bằng"
+      ]
+     ],
+     "b": [
+      "4 đại học vào nhóm hàng đầu: ĐHQG-HCM top 100 thế giới (2045); ĐH Kinh tế, ĐH Y Dược, ĐH Việt – Đức nhóm 100 châu Á",
+      "6 khu đô thị đại học (ĐHQG, Xuân Thới Sơn, Hưng Long, Hòa Phú – Phú Tân – Phú Chánh, Cái Mép – Phú Mỹ, Bắc Tân Uyên) + 4 cụm giáo dục nghề nghiệp",
+      "Ngành ưu tiên: công nghệ số, AI, vi mạch; chế tạo; tài chính – logistics; sức khỏe – dược; du lịch, kinh tế biển, xanh"
+     ],
+     "src": "Bản vẽ 26"
+    },
+    {
+     "t": "Nhà ở & an sinh",
+     "b": [
+      "~40 m² sàn/người",
+      "200.000 căn nhà ở xã hội đến 2030",
+      "Chỉnh trang chung cư cũ, di dời nhà ven kênh rạch"
+     ],
+     "src": "Bản vẽ 23; QĐ 7308"
+    },
+    {
+     "t": "Văn hóa – thể thao",
+     "b": [
+      "UNESCO – thành phố sáng tạo điện ảnh",
+      "Khu liên hợp thể thao Rạch Chiếc, Bàu Bàng, Phú Thọ",
+      "Bảo tồn di sản, cảnh quan đô thị lịch sử (bản vẽ 21)"
+     ],
+     "src": "QĐ 7308; bản vẽ 21"
+    }
+   ]
+  },
+  {
+   "t": "Đô thị – nông thôn – đất đai",
+   "s": "TOD, đô thị loại 2, 3",
+   "col": "#c9a7ff",
+   "src": "Bản vẽ 05, 15, 16; QĐ 7308",
+   "c": [
+    {
+     "t": "Hệ thống đô thị",
+     "s": "bản vẽ 05",
+     "b": [
+      "<b>Đến 2030:</b> 3 đô thị trung tâm (Trung tâm lịch sử, Thủ Dầu Một, Vũng Tàu) tính chỉ tiêu loại 1, đặc biệt · đô thị loại 2: Thủ Đức, Dĩ An, Thuận An, Tân Uyên, Bến Cát, Phú Mỹ, Bà Rịa · còn lại loại 3",
+      "<b>Sau 2030:</b> nâng lên loại 2: Bàu Bàng, Bắc Tân Uyên, Hóc Môn, Bình Chánh, Bình Lợi, Hưng Long – Tân Kiên, Nhà Bè – Hiệp Phước, Châu Đức, Đất Đỏ, ven biển Phước Hải – Hồ Tràm",
+      "Vẫn loại 3: Dầu Tiếng, Phú Giáo, An Nhơn Tây, Củ Chi, Phú Hòa Đông, Bình Khánh, Cần Giờ, Long Điền, Côn Đảo",
+      "Xã đủ chuẩn sau 2030 lên phường"
+     ],
+     "src": "Bản vẽ 05 (đọc từ ký hiệu trên bản vẽ)"
+    },
+    {
+     "t": "TOD & “đô thị 15 phút”",
+     "b": [
+      "“Đô thị 15 phút, thành phố đa tâm 30 phút”",
+      "Nén, hỗn hợp chức năng trong bán kính 400–800 m quanh ga",
+      "Bến xe lớn chuyển thành đầu mối TOD"
+     ],
+     "src": "QĐ 7308"
+    },
+    {
+     "t": "Sử dụng đất",
+     "tbl": [
+      [
+       "Nghìn ha",
+       "2030",
+       "2040",
+       "2050"
+      ],
+      [
+       "Đô thị",
+       "175–200",
+       "200–220",
+       "240–265"
+      ],
+      [
+       "Khu chức năng",
+       "47–52",
+       "62–69",
+       "78–98"
+      ],
+      [
+       "Nông thôn, nông nghiệp",
+       "295–330",
+       "245–265",
+       "185–205"
+      ],
+      [
+       "Quốc phòng, an ninh",
+       "17,6–19,6",
+       "17,6–21,5",
+       "17,6–21,5"
+      ]
+     ],
+     "b": [
+      "Cây xanh công cộng 19.000–20.000 ha (2050), 7,0–7,5 m²/người",
+      "Khu trọng điểm phát triển đô thị 65.000–85.000 ha"
+     ],
+     "src": "QĐ 7308; bản vẽ 15"
+    },
+    {
+     "t": "Khu chức năng",
+     "tbl": [
+      [
+       "Khu chức năng",
+       "Quy mô (ha)"
+      ],
+      [
+       "KCN, cụm CN",
+       "51.000–55.000"
+      ],
+      [
+       "Khu công nghệ cao",
+       "6.000–10.000"
+      ],
+      [
+       "Đô thị đại học",
+       "5.000–8.000"
+      ],
+      [
+       "Nông nghiệp CNC",
+       "4.000–6.000"
+      ],
+      [
+       "Logistics, FTZ",
+       "4.000–6.000"
+      ],
+      [
+       "Thể thao",
+       "500–1.500"
+      ],
+      [
+       "Công nghệ số",
+       "500–1.500"
+      ],
+      [
+       "Tài chính quốc tế",
+       "~898"
+      ],
+      [
+       "Cụm y tế chuyên sâu",
+       "300–600"
+      ]
+     ],
+     "src": "QĐ 7308"
+    },
+    {
+     "t": "Không gian đa tầng",
+     "b": [
+      "Ngầm: tầng nông – sâu – rất sâu; trung tâm ngầm ở lõi, Thủ Thiêm, Chợ Lớn – Phú Thọ…",
+      "Tầm thấp < 3.000 m · tầm cao > 3.000 m: lập quy hoạch riêng",
+      "Cao tầng chọn lọc ở Thủ Thiêm, trung tâm mới, TOD; mật độ thấp ở vùng sụt lún phía Tây, Nam"
+     ],
+     "src": "QĐ 7308; bản vẽ 20"
+    }
+   ]
+  },
+  {
+   "t": "Giao thông – logistics",
+   "s": "metro, cao tốc, cảng",
+   "col": "#ff8a3d",
+   "src": "QĐ 7308 mục V.6; bản vẽ 07, 08",
+   "map": "Giao thông",
+   "b": [
+    "Vận tải công cộng đảm nhận 35–50% (2030) → 65% (2045–2050)."
+   ],
+   "c": [
+    {
+     "t": "Đường sắt đô thị",
+     "stats": [
+      [
+       "~256 km",
+       "metro đến 2030"
+      ],
+      [
+       "18 tuyến",
+       "~961 km đến 2050"
+      ],
+      [
+       "~450 km",
+       "LRT, tàu điện mặt đất"
+      ]
+     ],
+     "b": [
+      "Đang khai thác: Metro số 1 Bến Thành – Suối Tiên",
+      "Dự án: Metro 2, Bến Thành – Cần Giờ, Thủ Thiêm – Long Thành"
+     ],
+     "src": "Bản vẽ 08, 23; QĐ 7308"
+    },
+    {
+     "t": "Cao tốc & vành đai",
+     "b": [
+      "Vành đai 2, 3, 4, 5 + nghiên cứu vành đai 2,5 · 3,5 · 4,5",
+      "CT.01, CT.02 Bắc – Nam; HCM – Long Thành – Dầu Giây; Biên Hòa – Vũng Tàu; HCM – Thủ Dầu Một – Chơn Thành; HCM – Mộc Bài; cao tốc trên QL51C",
+      "Tuyến vượt biển Cần Giờ – Vũng Tàu (cầu + hầm)"
+     ],
+     "src": "Bản vẽ 07; QĐ 7308"
+    },
+    {
+     "t": "Đường sắt quốc gia",
+     "b": [
+      "Tốc độ cao Bắc – Nam; HCM – Cần Thơ; HCM – Lộc Ninh; HCM – Tây Ninh; Biên Hòa – Vũng Tàu",
+      "Nhánh vào cảng Hiệp Phước, Cái Mép – Thị Vải, Cần Giờ",
+      "Ga khách: Sài Gòn, An Bình, Tân Kiên, Thủ Thiêm"
+     ],
+     "src": "Bản vẽ 08; QĐ 7308"
+    },
+    {
+     "t": "Sân bay",
+     "b": [
+      "Tân Sơn Nhất 4E ~50 triệu khách/năm (2030)",
+      "Long Thành: 25 triệu khách (GĐ1) → ~100 triệu khách, 5 triệu tấn hàng (2035)",
+      "Côn Đảo 4E → 5 triệu khách (2050); chuyên dùng Đất Đỏ, Gò Găng, Dầu Tiếng"
+     ],
+     "src": "QĐ 7308"
+    },
+    {
+     "t": "Cảng biển",
+     "b": [
+      "Nhóm cảng 4, tiềm năng loại đặc biệt; luồng ~322 km",
+      "Cái Mép (tàu 80.000–250.000 DWT), Thị Vải, Long Sơn, Hiệp Phước",
+      "Cảng trung chuyển quốc tế Cần Giờ (tàu đến 24.000 TEU); tổ hợp Cái Mép Hạ",
+      "Cát Lái không mở rộng; cảng trên sông Sài Gòn di dời"
+     ],
+     "src": "QĐ 7308; bản vẽ 08"
+    },
+    {
+     "t": "Logistics & cảng cạn",
+     "b": [
+      "Trung tâm logistics An Bình, Tân Kiên",
+      "6 cảng cạn: An Sơn, Sóng Thần, TBS Tân Vạn, An Tây – Rạch Bắp, Phú Mỹ – Cái Mép, Mỹ Xuân – Phước Hòa",
+      "Đường thủy: HCM – Cần Thơ – Cà Mau, Tây Ninh – HCM – Cái Mép"
+     ],
+     "src": "QĐ 7308 mục V.4"
+    }
+   ]
+  },
+  {
+   "t": "Hạ tầng kỹ thuật – môi trường",
+   "s": "chống ngập, nước, điện, rác",
+   "col": "#9be7ff",
+   "src": "QĐ 7308; bản vẽ 09–14",
+   "c": [
+    {
+     "t": "Chống ngập",
+     "b": [
+      "Chuyển sang “thích ứng với nước”; 7 tiểu vùng kiểm soát ngập ở lõi",
+      "2026–30: xóa điểm ngập, giảm 50% thiệt hại",
+      "2031–50: đô thị bọt biển; dự án dành 5–10% diện tích cho hồ điều tiết"
+     ],
+     "src": "QĐ 7308; bản vẽ 12"
+    },
+    {
+     "t": "Cấp nước",
+     "b": [
+      "100% dân được cấp nước sạch",
+      "3 vùng cấp nước; nước mặt là chính, dời điểm thu lên thượng lưu; dài hạn lấy từ hồ Dầu Tiếng, Trị An",
+      "Giảm dần khai thác nước ngầm"
+     ],
+     "src": "QĐ 7308; bản vẽ 09"
+    },
+    {
+     "t": "Năng lượng",
+     "b": [
+      "10 vùng phụ tải; LNG Hiệp Phước, Long Sơn, Nhơn Trạch",
+      "Điện gió Vũng Tàu, Cần Giờ, Côn Đảo",
+      "Ngầm hóa lưới 110–220 kV nội đô"
+     ],
+     "src": "QĐ 7308; bản vẽ 10"
+    },
+    {
+     "t": "Nước thải & chất thải rắn",
+     "b": [
+      "Nước thải sinh hoạt 70% (2030) → ≥ 80% (2050); công nghiệp, y tế 100%",
+      "Rác thu gom 100%; > 90% tái chế, đốt thu hồi năng lượng; ≤ 10% chôn lấp",
+      "7 khu xử lý tập trung (Đa Phước, Tây Bắc, Tóc Tiên…)"
+     ],
+     "src": "QĐ 7308; bản vẽ 13"
+    },
+    {
+     "t": "Môi trường & khí hậu",
+     "b": [
+      "Phát thải ròng bằng 0 từ 2045",
+      "Bảo tồn VQG Côn Đảo, KBT Bình Châu – Phước Bửu, KDTSQ Cần Giờ; giữ ~71.000 ha đất lâm nghiệp",
+      "Cao độ nền theo từng lưu vực; ưu tiên giải pháp dựa vào thiên nhiên"
+     ],
+     "src": "QĐ 7308"
+    },
+    {
+     "t": "Hạ tầng số",
+     "b": [
+      "Băng rộng di động phủ ~100% dân số; 5G/6G, cáp quang biển",
+      "Trung tâm dữ liệu ≥ Tier 3"
+     ],
+     "src": "QĐ 7308; bản vẽ 11"
+    }
+   ]
+  },
+  {
+   "t": "Dự án lớn & đột phá",
+   "s": "5 dự án, 8 nhiệm vụ",
+   "col": "#ff5d8f",
+   "src": "Bản vẽ 20; NQ 123; QĐ 7308",
+   "c": [
+    {
+     "t": "5 dự án lớn",
+     "s": "bản vẽ 20",
+     "b": [
+      "Tiêu chí chọn: thúc đẩy cùng lúc 3 định hướng chiến lược · tác động quy mô toàn vùng · làm chất xúc tác cho đầu tư tiếp theo, TOD, tái thiết, vốn tư nhân · không trùng dự án đã quy hoạch đầy đủ hoặc đang triển khai"
+     ],
+     "src": "Bản vẽ 20",
+     "c": [
+      {
+       "t": "1 · Trục đường sắt vùng",
+       "b": [
+        "Bình Dương – TP.HCM – Bà Rịa – Vũng Tàu",
+        "Xương sống đường sắt nối Bắc – trung tâm – cảng biển phía Nam"
+       ]
+      },
+      {
+       "t": "2 · Hành lang sông Sài Gòn & Đồng Nai",
+       "b": [
+        "Hành lang chiến lược hai con sông: đô thị ven sông, giao thông thủy, không gian xanh"
+       ]
+      },
+      {
+       "t": "3 · Vịnh Gành Rái",
+       "b": [
+        "Phát triển tích hợp vịnh Gành Rái: Cần Giờ – Phú Mỹ – Vũng Tàu",
+        "Gắn cảng, FTZ, tuyến vượt biển"
+       ]
+      },
+      {
+       "t": "4 · TOD công nghiệp Bàu Bàng",
+       "b": [
+        "TOD công nghiệp thông minh trên trục đường sắt phía Bắc"
+       ]
+      },
+      {
+       "t": "5 · Đô thị phía Tây",
+       "b": [
+        "Đô thị mới phía Tây (Western New City), gắn cực y tế – giáo dục"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "8 nhiệm vụ trọng tâm",
+     "b": [
+      "Mô hình tăng trưởng mới: KHCN, ĐMST, chuyển đổi số",
+      "Thể chế đột phá: Luật Phát triển đô thị, phân cấp, sandbox",
+      "Kinh tế biển",
+      "Không gian đa cực, thích ứng khí hậu",
+      "Huy động nguồn lực: tư nhân, FDI, đất đai, PPP, trái phiếu",
+      "Đô thị văn minh: tái thiết, nhà ở xã hội",
+      "Văn hóa, con người, giáo dục, y tế",
+      "Quốc phòng, an ninh, hội nhập"
+     ],
+     "src": "NQ 123"
+    },
+    {
+     "t": "5 đột phá chiến lược",
+     "b": [
+      "Tầm nhìn 100 năm, hướng mốc 2075",
+      "Tái cấu trúc kinh tế theo 4 nhóm động lực",
+      "Quy hoạch đa cực, đa trung tâm, đa tầng; vành đai xanh, đô thị bọt biển",
+      "Thể chế linh hoạt, vượt trội; trái phiếu đô thị, thu hồi giá trị đất",
+      "Hạ tầng: cao tốc, đường sắt nối cảng, chống ngập, hạ tầng số"
+     ],
+     "src": "NQ 123"
+    },
+    {
+     "t": "Nguồn lực",
+     "b": [
+      "Đầu tư công dẫn dắt; PPP; trái phiếu xanh, trái phiếu đô thị",
+      "Thu hồi giá trị tăng thêm từ đất quanh đường sắt, TOD",
+      "Danh mục, tiến độ cụ thể nằm trong Kế hoạch thực hiện quy hoạch"
+     ],
+     "src": "QĐ 7308"
+    }
+   ]
+  },
+  {
+   "t": "Tổ chức thực hiện",
+   "s": "công bố, triển khai",
+   "col": "#aab2e6",
+   "src": "QĐ 7308 Điều 2–4; KH 643",
+   "c": [
+    {
+     "t": "Hiệu lực & thay thế",
+     "b": [
+      "Hiệu lực từ ngày ký 31/10/2026",
+      "Thay thế nội dung cùng cấp của QH tỉnh Bình Dương, Bà Rịa – Vũng Tàu, QH TP.HCM và QHC TP.HCM đến 2040 (QĐ 1125/QĐ-TTg)",
+      "Quy hoạch đã duyệt còn hiệu lực đến khi hết hạn hoặc điều chỉnh"
+     ],
+     "src": "QĐ 7308 Điều 3–4"
+    },
+    {
+     "t": "Phân công",
+     "b": [
+      "Sở Quy hoạch – Kiến trúc: đóng dấu hồ sơ, đưa lên CSDL quốc gia ≤ 30 ngày, trình Kế hoạch thực hiện ≤ 3 tháng",
+      "Sở Tài chính: công bố ≤ 15 ngày, đánh giá định kỳ 5 năm",
+      "Viện Nghiên cứu phát triển: chịu trách nhiệm số liệu, bản đồ",
+      "Xã, phường, đặc khu: công khai, lập quy hoạch cấp xã"
+     ],
+     "src": "QĐ 7308 Điều 3"
+    },
+    {
+     "t": "Công bố (KH 643)",
+     "b": [
+      "Hội nghị công bố 8h00 ngày 23/11/2026, Trung tâm Triển lãm Quy hoạch (phường An Khánh)",
+      "Triển lãm quy hoạch 1 tháng cho người dân",
+      "Một nguồn dữ liệu chính thức do Sở QH-KT cung cấp (đường dẫn, mã QR)"
+     ],
+     "src": "KH 643/KH-UBND"
+    }
+   ]
+  }
+ ]
+}

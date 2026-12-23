@@ -1,0 +1,390 @@
+{
+ "cuc_dong_luc": [
+  {
+   "k": 1,
+   "name": "Cực lõi trung tâm tài chính – dịch vụ quốc tế",
+   "place": "Sài Gòn – Chợ Lớn – Thủ Thiêm và đoạn trung tâm hai bờ sông Sài Gòn",
+   "ll": [
+    106.7,
+    10.775
+   ],
+   "d": "Quản trị siêu đô thị, trung tâm tài chính quốc tế, dịch vụ cao cấp, kinh tế tri thức, văn hóa sáng tạo, di sản. Tính chất (bản vẽ 19): “Trung tâm quản trị và tài chính”."
+  },
+  {
+   "k": 2,
+   "name": "Cực đổi mới sáng tạo phía Đông",
+   "place": "Thủ Đức – Thuận An – Dĩ An – Tân Uyên, kết nối sân bay Long Thành",
+   "ll": [
+    106.78,
+    10.875
+   ],
+   "d": "AI, bán dẫn, R&D, đại học, khởi nghiệp, công nghệ cao. Tính chất (bản vẽ 19): “Thung lũng đổi mới sáng tạo của Đông Nam Á”."
+  },
+  {
+   "k": 3,
+   "name": "Cực đô thị – y tế – giáo dục phía Tây",
+   "place": "Từ xã Bình Hưng đến xã Hóc Môn (bản vẽ 19 ghi: Vĩnh Lộc – Bình Lợi – Bình Chánh)",
+   "ll": [
+    106.585,
+    10.775
+   ],
+   "d": "Y tế chuyên sâu, giáo dục – đào tạo, đô thị sinh thái, triển lãm cấp vùng; thêm trung tâm việc làm, giảm áp lực cho lõi. Tính chất: “Trung tâm nghiên cứu, y tế – giáo dục”."
+  },
+  {
+   "k": 4,
+   "name": "Cực công nghiệp – logistics phía Bắc",
+   "place": "Thủ Dầu Một – Bến Cát – Bàu Bàng",
+   "ll": [
+    106.62,
+    11.12
+   ],
+   "d": "Sản xuất tiên tiến, công nghiệp công nghệ cao, logistics, trung tâm phân phối vùng. Tính chất: “Công xưởng công nghệ cao và logistics thông minh”."
+  },
+  {
+   "k": 5,
+   "name": "Cực cảng biển – thương mại tự do – năng lượng phía Nam",
+   "place": "Châu Đức, Phú Mỹ, Long Sơn, Bà Rịa và khu cảng biển Cần Giờ",
+   "ll": [
+    107.08,
+    10.56
+   ],
+   "d": "Cảng trung chuyển quốc tế, khu thương mại tự do (FTZ), logistics toàn cầu, kinh tế hàng hải, năng lượng. Tính chất: “Trung tâm giao thương quốc tế của Việt Nam”."
+  }
+ ],
+ "ve_tinh": [
+  {
+   "k": 1,
+   "name": "Côn Đảo",
+   "place": "Đặc khu ngoài khơi",
+   "ll": [
+    106.61,
+    8.69
+   ],
+   "d": "Du lịch, đô thị sinh thái biển đảo, di sản – lịch sử, nghỉ dưỡng chất lượng cao, bảo tồn, nghiên cứu khoa học; đảo xanh, phát thải thấp; gắn quốc phòng, an ninh."
+  },
+  {
+   "k": 2,
+   "name": "Vũng Tàu – Long Hải – Hồ Tràm",
+   "place": "Dải ven biển phía Đông Nam",
+   "ll": [
+    107.25,
+    10.42
+   ],
+   "d": "Chuỗi đô thị du lịch nghỉ dưỡng, giải trí, dịch vụ biển quốc tế, thể thao, sức khỏe, MICE, kinh tế đêm; kiểm soát mật độ, bảo vệ bờ biển, rừng ven biển."
+  },
+  {
+   "k": 3,
+   "name": "Hóc Môn – Củ Chi",
+   "place": "Cửa ngõ Tây Bắc",
+   "ll": [
+    106.53,
+    10.97
+   ],
+   "d": "Đô thị sinh thái, dịch vụ cửa ngõ Tây Bắc, công nghệ sinh học, nông nghiệp – công nghiệp công nghệ cao, logistics nông sản, du lịch văn hóa – lịch sử."
+  },
+  {
+   "k": 4,
+   "name": "Bàu Bàng",
+   "place": "Phía Bắc",
+   "ll": [
+    106.63,
+    11.26
+   ],
+   "d": "Công nghiệp công nghệ cao, logistics, đô thị công nghiệp thế hệ mới, trung tâm thể thao phía Bắc."
+  },
+  {
+   "k": 5,
+   "name": "Bắc Tân Uyên",
+   "place": "Ven sông Đồng Nai",
+   "ll": [
+    106.84,
+    11.1
+   ],
+   "d": "Dịch vụ công nghiệp, logistics, giáo dục đại học, đô thị sinh thái ven sông; khai thác hành lang sông Đồng Nai gắn cảng, bến thủy."
+  }
+ ],
+ "lien_ket": [
+  {
+   "k": 1,
+   "name": "Liên kết Bắc – Nam",
+   "place": "CT Chơn Thành – Hoa Lư, CT Mộc Bài, QL22, sông Sài Gòn – Đồng Nai, ĐS Bàu Bàng – Long Thành – Cái Mép",
+   "path": [
+    [
+     106.64,
+     11.27
+    ],
+    [
+     106.62,
+     11.12
+    ],
+    [
+     106.66,
+     10.98
+    ],
+    [
+     106.7,
+     10.8
+    ],
+    [
+     106.86,
+     10.79
+    ],
+    [
+     107.04,
+     10.77
+    ],
+    [
+     107.07,
+     10.63
+    ],
+    [
+     107.03,
+     10.52
+    ]
+   ],
+   "d": "Nối các cửa ngõ phía Bắc, vùng công nghiệp, khu trung tâm, Long Thành, Phú Mỹ và cụm cảng Cái Mép – Thị Vải."
+  },
+  {
+   "k": 2,
+   "name": "Liên kết Đông – Tây",
+   "place": "VĐ3, VĐ4, VĐ5, CT HCM – Long Thành – Dầu Giây, Biên Hòa – Vũng Tàu, Long Thành – Hồ Tràm, Võ Văn Kiệt kéo dài, đường ven biển",
+   "path": [
+    [
+     106.36,
+     10.66
+    ],
+    [
+     106.55,
+     10.72
+    ],
+    [
+     106.7,
+     10.77
+    ],
+    [
+     106.88,
+     10.81
+    ],
+    [
+     107.04,
+     10.78
+    ],
+    [
+     107.17,
+     10.56
+    ],
+    [
+     107.27,
+     10.43
+    ]
+   ],
+   "d": "Nối Đồng bằng sông Cửu Long với trung tâm Thành phố, Long Thành và không gian kinh tế biển, đảo."
+  },
+  {
+   "k": 3,
+   "name": "Liên kết công nghiệp – sản xuất – logistics",
+   "place": "Bến Cát → Tân Uyên → Dĩ An → Hiệp Phước → Cái Mép",
+   "path": [
+    [
+     106.59,
+     11.15
+    ],
+    [
+     106.8,
+     11.07
+    ],
+    [
+     106.77,
+     10.9
+    ],
+    [
+     106.79,
+     10.77
+    ],
+    [
+     106.75,
+     10.63
+    ],
+    [
+     106.9,
+     10.56
+    ],
+    [
+     107.03,
+     10.52
+    ]
+   ],
+   "d": "Tổ chức chuỗi sản xuất, chế biến, kho vận, cảng biển, hàng không và phân phối theo hướng đa phương thức."
+  },
+  {
+   "k": 4,
+   "name": "Liên kết hạ tầng đô thị đa tầng",
+   "place": "Không gian ngầm, mặt đất, tầm thấp, tầm cao",
+   "ll": [
+    106.7,
+    10.78
+   ],
+   "d": "Tích hợp giao thông mặt đất, đường sắt, không gian ngầm, tầm thấp, tầm cao và hạ tầng số. Đây là liên kết theo chiều đứng, không vẽ thành tuyến trên bản đồ."
+  },
+  {
+   "k": 5,
+   "name": "Liên kết xanh – xanh dương",
+   "place": "Sông Sài Gòn – Đồng Nai, cửa sông, rừng ngập mặn Cần Giờ, biển",
+   "ll": [
+    106.8,
+    10.62
+   ],
+   "d": "Nối hồ, rừng, nông nghiệp, sông, cửa sông, rừng ngập mặn, biển và đảo. Hành lang sông Sài Gòn – Đồng Nai là cấu trúc không gian xanh – xanh dương chiến lược."
+  }
+ ],
+ "vung": [
+  {
+   "k": 1,
+   "name": "Lõi đô thị – tài chính – quản trị – di sản",
+   "ha": "17.000–17.500",
+   "pop": "5,90–6,20",
+   "d": "Trung tâm chính trị, hành chính, tài chính, thương mại, du lịch cao cấp, văn hóa, đối ngoại; bảo tồn di sản, tái thiết, TOD, không gian ngầm."
+  },
+  {
+   "k": 2,
+   "name": "Đổi mới sáng tạo phía Đông",
+   "ha": "42.900–43.300",
+   "pop": "4,98–5,25",
+   "d": "Đô thị tri thức, thông minh: khoa học – công nghệ, đại học, ĐMST, CN công nghệ cao, kinh tế số; đầu mối với Long Thành."
+  },
+  {
+   "k": 3,
+   "name": "Tây – Tây Nam",
+   "ha": "83.200–83.600",
+   "pop": "5,79–6,09",
+   "place": "3A Bình Chánh – Bình Tân · 3B Củ Chi – Hóc Môn (theo bản vẽ 17)",
+   "d": "Cửa ngõ ĐBSCL: logistics, thương mại, công nghiệp sạch, y sinh, y tế, giáo dục; phía Bắc đô thị sinh thái, nông nghiệp CNC; giữ vùng trữ nước."
+  },
+  {
+   "k": 4,
+   "name": "Đô thị công nghiệp – dịch vụ phía Bắc",
+   "ha": "160.000–160.400",
+   "pop": "3,10–3,26",
+   "d": "Hậu phương sản xuất hiện đại, cửa ngõ phía Bắc: CN công nghệ cao, CN xanh, logistics, dịch vụ kỹ thuật, đào tạo nhân lực."
+  },
+  {
+   "k": 5,
+   "name": "Sinh thái và dự trữ phát triển",
+   "ha": "130.200–131.000",
+   "pop": "0,84–0,98",
+   "place": "5A Dầu Tiếng (Bắc – Tây Bắc) · 5B Xuyên Mộc (Đông Nam)",
+   "d": "Vùng cân bằng sinh thái: bảo vệ nguồn nước (hồ Dầu Tiếng), rừng, đa dạng sinh học, nông nghiệp CNC; quỹ đất dự trữ dài hạn, kiểm soát chặt đô thị hóa."
+  },
+  {
+   "k": 6,
+   "name": "Tây Bắc và phía Nam",
+   "ha": "18.100–18.500",
+   "pop": "2,17–2,28",
+   "place": "Bản vẽ 17: Nhà Bè – Hiệp Phước – khu Nam (Tân Thuận, Phú Mỹ, Tân Hưng…), Bình Hưng, Chánh Hưng",
+   "d": "Lưu ý: văn bản QĐ đặt Hóc Môn – Củ Chi vào vùng này, nhưng bản vẽ 17 xếp Củ Chi – Hóc Môn vào vùng 3 (3B); bản đồ theo bản vẽ vì diện tích khớp QĐ. Tây Bắc: đô thị sinh thái, logistics, CN và nông nghiệp CNC, du lịch lịch sử. Phía Nam: đô thị sinh thái nước – cảng – logistics, nối trung tâm với Cần Giờ, Đồng Nai."
+  },
+  {
+   "k": 7,
+   "name": "Sinh thái biển Cần Giờ",
+   "ha": "71.900–72.300",
+   "pop": "0,56–0,59",
+   "d": "Không gian sinh thái biển đặc thù, cửa ngõ hướng biển; bảo vệ Khu dự trữ sinh quyển; đô thị sinh thái, đô thị nước; cảng, logistics có chọn lọc."
+  },
+  {
+   "k": 8,
+   "name": "Cảng biển – logistics – công nghiệp – năng lượng",
+   "ha": "99.400–99.800",
+   "pop": "1,11–1,34",
+   "d": "Vùng động lực Đông Nam: cảng nước sâu Cái Mép – Thị Vải, logistics quốc tế, hàng hải, CN công nghệ cao, CN xanh, năng lượng, thương mại tự do."
+  },
+  {
+   "k": 9,
+   "name": "Du lịch biển Vũng Tàu – Long Hải – Hồ Tràm – Bình Châu",
+   "ha": "45.700–46.100",
+   "pop": "0,99–1,05",
+   "d": "Vũng Tàu: dịch vụ biển tổng hợp; Long Hải – Phước Hải: đô thị, du lịch, văn hóa – sinh thái; Hồ Tràm – Bình Châu: nghỉ dưỡng, sức khỏe tầm quốc tế. Hạn chế bê tông hóa bờ biển."
+  },
+  {
+   "k": 10,
+   "name": "Đặc khu Côn Đảo",
+   "ha": "7.500–8.100",
+   "pop": "0,065–0,07",
+   "place": "Côn Sơn, Cỏ Ống, Bến Đầm",
+   "d": "Đảo xanh, thông minh, phát triển có kiểm soát theo sức tải; bảo tồn VQG Côn Đảo và di tích; du lịch chất lượng cao; quốc phòng, an ninh biển đảo."
+  }
+ ],
+ "dau_moi_ha_tang": [
+  {
+   "k": "A",
+   "name": "Sân bay Tân Sơn Nhất",
+   "ll": [
+    106.6522,
+    10.8209
+   ],
+   "d": "Cửa ngõ hàng không hiện hữu; tăng cường kết nối theo quy hoạch chuyên ngành."
+  },
+  {
+   "k": "A",
+   "name": "Sân bay Long Thành",
+   "ll": [
+    107.0486,
+    10.777
+   ],
+   "d": "Nằm ngoài ranh TP (Đồng Nai); điểm nút của cực Đông – Đông Bắc và các liên kết Bắc – Nam, Đông – Tây."
+  },
+  {
+   "k": "R",
+   "name": "Ga liên vận quốc tế An Bình",
+   "ll": [
+    106.7556,
+    10.8912
+   ],
+   "d": "Đầu mối đường sắt liên vận; gắn phát triển TOD."
+  },
+  {
+   "k": "C",
+   "name": "Cụm cảng Cái Mép – Thị Vải",
+   "ll": [
+    107.018,
+    10.54
+   ],
+   "d": "Cụm cảng cửa ngõ quốc tế, đầu cuối của liên kết Bắc – Nam."
+  },
+  {
+   "k": "C",
+   "name": "Tổ hợp cảng Cái Mép Hạ · Khu thương mại tự do",
+   "ll": [
+    107.028,
+    10.487
+   ],
+   "d": "Liên danh do CTCP Đô thị Du lịch Cần Giờ (thành viên Vingroup) đứng đầu; ~2.537 ha, ~204.658 tỷ đồng. Xem chi tiết ở lớp Giao thông."
+  },
+  {
+   "k": "C",
+   "name": "Cảng trung chuyển quốc tế Cần Giờ",
+   "ll": [
+    106.9862,
+    10.4965
+   ],
+   "d": "Triển khai tuân thủ quy hoạch cấp trên, đánh giá môi trường và yêu cầu quốc phòng, an ninh."
+  },
+  {
+   "k": "T",
+   "name": "TT chính trị – hành chính Thủ Thiêm – An Khánh",
+   "ll": [
+    106.722,
+    10.778
+   ],
+   "d": "Trung tâm chính trị – hành chính Thành phố, thống nhất với vai trò cực lõi."
+  },
+  {
+   "k": "T",
+   "name": "Rạch Chiếc",
+   "ll": [
+    106.765,
+    10.8
+   ],
+   "d": "Trung tâm đô thị thể thao, văn hóa, sáng tạo và giải trí phức hợp tầm cỡ quốc tế."
+  }
+ ]
+}
