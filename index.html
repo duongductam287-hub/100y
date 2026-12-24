@@ -30,6 +30,11 @@ h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:10px 0 14px;font-weigh
 .card p{margin:0;color:var(--mut);font-size:15px}
 .card ul{margin:4px 0 0;padding-left:18px;color:#d5daff;font-size:14.5px}
 .card .go{margin-top:auto;font-weight:700;color:var(--amber)}
+.mini{margin:6px 0 4px;flex:1;min-height:200px;display:flex;align-items:center;justify-content:center}
+.mini svg{width:100%;max-height:260px;height:auto;overflow:visible}
+.mini path{stroke:#0b1237;stroke-width:.6;transition:opacity .2s}
+.card:hover .mini path{opacity:.92}
+.mini text{font:800 15px "Be Vietnam Pro",sans-serif;fill:#0b1237;text-anchor:middle;dominant-baseline:central}
 .side{display:grid;gap:16px}
 .side .card{padding:20px}
 .side .ic{background:#8b9cff}
@@ -57,6 +62,7 @@ footer p{margin:4px 0}
    <h2>Sa bàn 3D</h2>
    <p>Xem quy hoạch trên bản đồ, đến từng phường, xã.</p>
    <ul><li>5 cực động lực, 5 vệ tinh, 10 vùng quản trị</li><li>Cao tốc, đường sắt, sân bay, cảng biển</li><li>Phủ 6 bản vẽ quy hoạch gốc để đối chiếu</li></ul>
+   <div class="mini" id="mini" aria-hidden="true"></div>
    <span class="go">Mở sa bàn →</span>
   </a>
   <div class="side">
@@ -79,5 +85,24 @@ footer p{margin:4px 0}
   <p>Ranh giới trên sa bàn mang tính tham khảo; ranh giới chính thức theo hồ sơ quy hoạch được phê duyệt.</p>
  </footer>
 </main>
+<script>
+// Bản đồ thu nhỏ 10 vùng (không gồm Côn Đảo) vẽ từ data/vung-cuc-ve-tinh.geojson
+(async()=>{try{
+ const Z=['#ffcf4a','#8b9cff','#ff9f43','#f2643a','#4cc9f0','#5b6cff','#3ccf8e','#8cc63f','#ffb38a','#9be7ff'];
+ const g=await (await fetch('data/vung-cuc-ve-tinh.geojson')).json();
+ const F=g.features.filter(f=>f.properties.loai==='vung'&&f.properties.so!==10);
+ const polys=f=>f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;
+ let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const k=Math.cos(10.8*Math.PI/180);
+ F.forEach(f=>polys(f).forEach(p=>p[0].forEach(([x,y])=>{x*=k;x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);})));
+ const W=480,H=W*(y1-y0)/(x1-x0),sx=W/(x1-x0);const P=([x,y])=>[((x*k-x0)*sx).toFixed(1),((y1-y)*sx).toFixed(1)];
+ let out=`<svg viewBox="0 0 ${W} ${H.toFixed(0)}">`;const lab=[];
+ const cen=r=>{let A=0,cx=0,cy=0;const q=r.map(P).map(v=>v.map(Number));for(let i=0;i<q.length-1;i++){const [x1,y1]=q[i],[x2,y2]=q[i+1],t=x1*y2-x2*y1;A+=t;cx+=(x1+x2)*t;cy+=(y1+y2)*t;}A/=2;return [Math.abs(A),cx/(6*A),cy/(6*A)];};
+ F.forEach(f=>{const n=f.properties.so;let d='';polys(f).forEach(p=>p.forEach(r=>{d+='M'+r.map(P).join('L')+'Z';}));
+  out+=`<path d="${d}" fill="${Z[n-1]}"/>`;const cs=polys(f).map(p=>cen(p[0])).sort((u,v)=>v[0]-u[0]);
+  cs.filter(c=>c[0]>cs[0][0]*.3).forEach(c=>lab.push([c[1],c[2],n]));});
+ lab.forEach(([x,y,n])=>{out+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="#fff" opacity=".92"/><text x="${x.toFixed(1)}" y="${y.toFixed(1)}">${n}</text>`;});
+ document.getElementById('mini').innerHTML=out+'</svg>';
+}catch(e){}})();
+</script>
 </body>
 </html>
