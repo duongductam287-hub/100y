@@ -1,11 +1,83 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1237">
 <title>Quy hoạch TP.HCM 2025–2050 · tầm nhìn 100 năm</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1237;color:#eef0ff;font:16px/1.5 system-ui,sans-serif}
-main{max-width:560px;padding:24px}small{color:#f6c445;font-weight:800;letter-spacing:.08em}h1{margin:.2em 0 .6em;font-size:26px}
-a{display:block;margin:10px 0;padding:16px 18px;border:1px solid #2a3474;border-radius:14px;color:#eef0ff;text-decoration:none}a:hover{border-color:#f6c445}a b{display:block}a span{color:#aab2e6;font-size:14px}</style></head>
-<body><main><small>QUY HOẠCH TỔNG THỂ TP.HCM</small><h1>2025–2050 · tầm nhìn 100 năm</h1>
-<a href="sa-ban-3d/"><b>Sa bàn 3D</b><span>168 phường, xã · 10 vùng · 5 cực · giao thông · lớp bản vẽ gốc</span></a>
-<a href="so-do-tu-duy/"><b>Sơ đồ tư duy</b><span>Bấm từng nhánh để mở nội dung chi tiết</span></a>
-<a href="https://github.com/duongductam287-hub/100y/tree/main/data"><b>Dữ liệu</b><span>GeoJSON, JSON để dùng lại</span></a>
-</main></body></html>
+<meta name="description" content="Sa bàn 3D, sơ đồ tư duy và dữ liệu Quy hoạch tổng thể TP.HCM 2025–2050, tầm nhìn 100 năm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--amber:#f6c445;--ink:#eef0ff;--mut:#aab2e6;--line:#2a3474}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(900px 600px at 15% 0%,#1d2a72 0,transparent 60%),radial-gradient(800px 600px at 100% 100%,#2a1d5c 0,transparent 55%),#0b1237;color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:56px 24px 40px}
+.kick{color:var(--amber);font-weight:800;letter-spacing:.1em;font-size:13px;margin:0}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:10px 0 14px;font-weight:800;letter-spacing:-.01em}
+.lead{color:var(--mut);max-width:680px;font-size:17px;margin:0 0 32px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 36px}
+.stat{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:rgba(16,23,63,.6)}
+.stat b{display:block;font-size:clamp(22px,3vw,30px);font-weight:800;color:var(--amber);font-variant-numeric:tabular-nums;line-height:1.2}
+.stat span{font-size:13.5px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,rgba(29,42,114,.75),rgba(16,23,63,.75));color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--amber)}
+.card:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--amber);color:#0b1237;font-weight:800;font-size:18px}
+.card h2{margin:4px 0 0;font-size:22px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.card ul{margin:4px 0 0;padding-left:18px;color:#d5daff;font-size:14.5px}
+.card .go{margin-top:auto;font-weight:700;color:var(--amber)}
+.side{display:grid;gap:16px}
+.side .card{padding:20px}
+.side .ic{background:#8b9cff}
+.side .card:last-child .ic{background:#3ccf8e}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+footer p{margin:4px 0}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}main{padding-top:36px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<main>
+ <p class="kick">QUY HOẠCH TỔNG THỂ TP.HCM</p>
+ <h1>2025–2050, tầm nhìn 100 năm</h1>
+ <p class="lead">Thành phố sau sắp xếp trở thành siêu đô thị đa cực, đa trung tâm, hướng tới đô thị toàn cầu vào cuối thế kỷ. Trang này giúp người đọc nắm toàn bộ quy hoạch bằng bản đồ và sơ đồ trực quan.</p>
+ <div class="stats">
+  <div class="stat"><b>6.772 km²</b><span>168 phường, xã, đặc khu</span></div>
+  <div class="stat"><b>27 triệu</b><span>dân số quy hoạch năm 2050</span></div>
+  <div class="stat"><b>5-5-5-10</b><span>cực, liên kết, vệ tinh, vùng</span></div>
+  <div class="stat"><b>2.500 tỷ USD</b><span>quy mô GRDP năm 2050</span></div>
+ </div>
+ <div class="cards">
+  <a class="card" href="sa-ban-3d/">
+   <span class="ic" aria-hidden="true">3D</span>
+   <h2>Sa bàn 3D</h2>
+   <p>Xem quy hoạch trên bản đồ, đến từng phường, xã.</p>
+   <ul><li>5 cực động lực, 5 vệ tinh, 10 vùng quản trị</li><li>Cao tốc, đường sắt, sân bay, cảng biển</li><li>Phủ 6 bản vẽ quy hoạch gốc để đối chiếu</li></ul>
+   <span class="go">Mở sa bàn →</span>
+  </a>
+  <div class="side">
+   <a class="card" href="so-do-tu-duy/">
+    <span class="ic" aria-hidden="true">◎</span>
+    <h2>Sơ đồ tư duy</h2>
+    <p>Bấm từng nhánh để mở nội dung, có biểu đồ và chế độ “Đi một vòng”.</p>
+    <span class="go">Mở sơ đồ →</span>
+   </a>
+   <a class="card" href="https://github.com/duongductam287-hub/100y/tree/main/data">
+    <span class="ic" aria-hidden="true">{ }</span>
+    <h2>Dữ liệu</h2>
+    <p>GeoJSON và JSON đã làm sạch để dùng lại trong GIS hoặc ứng dụng khác.</p>
+    <span class="go">Xem dữ liệu →</span>
+   </a>
+  </div>
+ </div>
+ <footer>
+  <p>Nguồn: NQ 123/NQ-HĐND ngày 30/10/2026 · QĐ 7308/QĐ-UBND ngày 31/10/2026 · KH 643/KH-UBND ngày 16/11/2026 · Hồ sơ bản vẽ quy hoạch (VIUP – BCG – Nikken Sekkei).</p>
+  <p>Ranh giới trên sa bàn mang tính tham khảo; ranh giới chính thức theo hồ sơ quy hoạch được phê duyệt.</p>
+ </footer>
+</main>
+</body>
+</html>
